@@ -6,6 +6,7 @@
 
 *Del plano del salón a la caja cuadrada, más la app del comensal.*
 
+[![CI](https://github.com/luis3698/comanda/actions/workflows/ci.yml/badge.svg)](https://github.com/luis3698/comanda/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/Node-20%2B-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Express](https://img.shields.io/badge/Express-4.x-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com)
