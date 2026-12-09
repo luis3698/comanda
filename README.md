@@ -17,6 +17,10 @@
 
 ---
 
+## 🖼️ Captura
+
+![Panel de control de SIGR con ventas por hora, ocupación de mesas y alertas de stock](docs/captura-panel.png)
+
 ## 📑 Índice
 
 | | Sección | Para qué |
@@ -259,7 +263,7 @@ La base escucha ahí y no en el 3306 para no chocar con un MySQL ya instalado en
 
 ## 🔑 Primer acceso
 
-Credenciales sembradas por `db/03_seed.sql`:
+Credenciales sembradas por `db/03_seed.sql`. **Son solo de demostración y desarrollo: cámbialas o elimínalas antes de cualquier uso real.**
 
 | Rol | Correo | Contraseña | Documento | PIN |
 |---|---|---|:--:|:--:|
