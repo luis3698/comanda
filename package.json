@@ -26,15 +26,15 @@
     "bd:reiniciar": "node scripts/vaciar.js --todo --si"
   },
   "dependencies": {
-    "bcryptjs": "^2.4.3",
+    "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
-    "dotenv": "^16.4.7",
+    "dotenv": "^18.0.10",
     "exceljs": "^4.4.0",
-    "express": "^4.21.2",
-    "multer": "^2.2.0",
-    "mysql2": "^3.11.5",
-    "pdfkit": "^0.19.1",
-    "ws": "^8.18.0"
+    "express": "^4.22.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0",
+    "pdfkit": "^0.21.0",
+    "ws": "^8.23.4"
   },
   "overrides": {
     "uuid": "^11.1.1"
