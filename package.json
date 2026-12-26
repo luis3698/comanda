@@ -37,9 +37,10 @@
     "ws": "^8.23.4"
   },
   "overrides": {
-    "uuid": "^11.1.1"
+    "uuid": "^11.1.1",
+    "unzipper": "^0.12.5"
   },
   "comentarios": {
-    "overrides": "exceljs arrastra uuid 8.3.2, con un aviso de seguridad (GHSA-w5hq-g745-h8pq: falta de comprobacion de limites en v3/v5/v6 cuando se pasa un buffer). exceljs solo llama a uuid.v4() sin argumentos, asi que la ruta vulnerable no es alcanzable; aun asi se fuerza la version parcheada en vez de degradar exceljs a la 3.4.0, que era el 'arreglo' que proponia npm audit y habria roto la exportacion a Excel. Verificado que la exportacion sigue funcionando con uuid 11."
+    "overrides": "exceljs arrastra uuid 8.3.2, con un aviso de seguridad (GHSA-w5hq-g745-h8pq: falta de comprobacion de limites en v3/v5/v6 cuando se pasa un buffer). exceljs solo llama a uuid.v4() sin argumentos, asi que la ruta vulnerable no es alcanzable; aun asi se fuerza la version parcheada en vez de degradar exceljs a la 3.4.0, que era el 'arreglo' que proponia npm audit y habria roto la exportacion a Excel. Verificado que la exportacion sigue funcionando con uuid 11. Ademas se fuerza unzipper ^0.12.5 (GHSA de Zip Slip en <=0.12.4): exceljs solo lo usa para leer archivos .xlsx en streaming y el proyecto solo los genera con writeBuffer, asi que no cambia el comportamiento."
   }
 }
